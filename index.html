@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <title>Account Creation</title>
+</head>
+<body>
+    <div class="container">
+        <form>
+            <h2>Create Account</h2>
+            <input type="text" id="un" placeholder="enter your username here"><br/>
+            <input type="password" id="pw" placeholder="enter your password here"><br/>
+            <input type="button" py-click="signup" value="Sign Up">
+    </form>
+    </div>
+    <div id="output" style="color: coral;"></div>
+    <py-script src="main.py"></py-script>
+</body>
+</html>
